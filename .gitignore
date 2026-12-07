@@ -1,0 +1,13 @@
+.backend/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+canvas-catalog.json
+canvas-state.json
+!examples/canvas-catalog.json
+!examples/canvas-state.json
+assets/covers/generated/
+*.log
+*.zip

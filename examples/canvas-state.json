@@ -1,0 +1,193 @@
+{
+  "modelContent": {
+    "kind": "victor-taste-tracker",
+    "version": 2,
+    "changes": [],
+    "added": [],
+    "removed": [],
+    "decisions": {
+      "disco": "kept",
+      "fularji": "kept",
+      "factory": "kept",
+      "park": "kept",
+      "hangzhou": "kept",
+      "waterfront": "kept",
+      "hongkong": "kept",
+      "composer": "kept",
+      "japan": "kept",
+      "kyoto": "kept",
+      "mplus": "kept",
+      "mood": "kept",
+      "sea": "kept",
+      "phasmid": "kept",
+      "cities": "kept",
+      "dream": "kept",
+      "snow": "kept",
+      "odyssey": "kept",
+      "baron": "kept",
+      "texts": "kept",
+      "eva": "kept",
+      "pond": "kept",
+      "tatami": "kept",
+      "cowboy": "kept",
+      "outer": "kept",
+      "babel": "kept",
+      "goro": "kept",
+      "church": "kept"
+    },
+    "canvasIds": [
+      "disco",
+      "fularji",
+      "factory",
+      "park",
+      "hangzhou",
+      "waterfront",
+      "hongkong",
+      "composer",
+      "japan",
+      "kyoto",
+      "mplus",
+      "mood",
+      "sea",
+      "phasmid",
+      "cities",
+      "dream",
+      "snow",
+      "odyssey",
+      "baron",
+      "texts",
+      "eva",
+      "pond",
+      "tatami",
+      "cowboy",
+      "outer",
+      "babel",
+      "goro",
+      "church"
+    ],
+    "links": []
+  },
+  "privateContent": {
+    "version": 5,
+    "revision": 1,
+    "focusId": "disco",
+    "positions": {
+      "disco": {
+        "x": 0,
+        "y": 0
+      },
+      "fularji": {
+        "x": 464,
+        "y": 0
+      },
+      "factory": {
+        "x": 375,
+        "y": 273
+      },
+      "park": {
+        "x": 143,
+        "y": 441
+      },
+      "hangzhou": {
+        "x": -143,
+        "y": 441
+      },
+      "waterfront": {
+        "x": -375,
+        "y": 273
+      },
+      "hongkong": {
+        "x": -464,
+        "y": 0
+      },
+      "composer": {
+        "x": -375,
+        "y": -273
+      },
+      "japan": {
+        "x": -143,
+        "y": -441
+      },
+      "kyoto": {
+        "x": 143,
+        "y": -441
+      },
+      "mplus": {
+        "x": 375,
+        "y": -273
+      },
+      "mood": {
+        "x": 840,
+        "y": 0
+      },
+      "sea": {
+        "x": 783,
+        "y": 303
+      },
+      "phasmid": {
+        "x": 621,
+        "y": 566
+      },
+      "cities": {
+        "x": 374,
+        "y": 752
+      },
+      "dream": {
+        "x": 78,
+        "y": 836
+      },
+      "snow": {
+        "x": -230,
+        "y": 808
+      },
+      "odyssey": {
+        "x": -506,
+        "y": 670
+      },
+      "baron": {
+        "x": -714,
+        "y": 442
+      },
+      "texts": {
+        "x": -826,
+        "y": 154
+      },
+      "eva": {
+        "x": -826,
+        "y": -154
+      },
+      "pond": {
+        "x": -714,
+        "y": -442
+      },
+      "tatami": {
+        "x": -506,
+        "y": -670
+      },
+      "cowboy": {
+        "x": -230,
+        "y": -808
+      },
+      "outer": {
+        "x": 78,
+        "y": -836
+      },
+      "babel": {
+        "x": 374,
+        "y": -752
+      },
+      "goro": {
+        "x": 621,
+        "y": -566
+      },
+      "church": {
+        "x": 783,
+        "y": -303
+      }
+    },
+    "panX": 0,
+    "panY": 0,
+    "zoom": 0.39,
+    "hiddenEdges": []
+  }
+}

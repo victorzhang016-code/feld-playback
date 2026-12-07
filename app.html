@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>品味追踪器 · FELD PLAYBACK</title><link rel="stylesheet" href="feld-theme.css"><link rel="stylesheet" href="canvas-ui.css"></head>
+<body><div id="victor-taste-tracker"><main id="vtt-stage" class="stage" aria-label="作品、地点与元素画布">
+<div class="screen-vignette" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+<header class="masthead"><div class="brand"><p>FELD</p><strong>PLAYBACK</strong></div><div><h2>品味追踪器</h2><p class="sub">找回记忆里的作品，追溯它们的来路。</p></div><div class="spectrum" aria-hidden="true"></div></header>
+<div class="top-right"><button id="vtt-find-open" class="tool" aria-haspopup="dialog" aria-controls="vtt-panel" title="在画布中查找（/）">查找</button><button id="vtt-layout" class="tool" disabled>整理布局</button><button id="vtt-batch-open" class="tool" hidden>待筛候选</button><button id="vtt-recall" class="tool">展开联想</button><button id="vtt-report" class="tool">品味报告</button></div>
+<div id="vtt-legend" class="legend" aria-label="作品分类"></div>
+<div id="vtt-save-conflict" class="save-conflict" role="status" hidden><span id="vtt-save-conflict-text"></span><div><button id="vtt-save-export" class="tool">导出本地记录</button><button id="vtt-save-reload" class="tool">载入最新画布</button></div></div>
+<div id="vtt-link-banner" class="link-banner" hidden><span id="vtt-link-hint" role="status" aria-live="polite"></span><button id="vtt-link-cancel" class="tool">取消</button></div>
+<div id="vtt-world" class="world"><svg id="vtt-links" class="links" aria-label="作品关系"></svg><div id="vtt-nodes"></div></div><div id="vtt-pan-surface" aria-hidden="true" hidden></div>
+<div id="vtt-empty" class="empty-state" hidden><h3>从一个记得的作品或地点开始。</h3><button id="vtt-empty-add" class="tool">＋ 添加</button><button id="vtt-empty-undo" class="tool">撤销删除</button></div>
+<footer class="footer"><div class="toolbar"><button id="vtt-add-open" class="tool">＋ 添加</button><button id="vtt-link-open" class="tool" aria-pressed="false">连线</button><button id="vtt-undo" class="tool" aria-label="撤销，Ctrl Z">撤销</button><button id="vtt-redo" class="tool" aria-label="重做，Ctrl Shift Z">重做</button></div><div class="readout"><span id="vtt-readout">正在读取画布…</span><span id="vtt-save-state" role="status"></span></div><div class="toolbar"><button id="vtt-zoom-out" class="tool symbol" aria-label="缩小">−</button><button id="vtt-fit" class="tool">全览</button><button id="vtt-zoom-in" class="tool symbol" aria-label="放大">＋</button></div></footer>
+<p id="vtt-feedback" class="toast" role="status" aria-live="polite"></p>
+<section id="vtt-panel" class="panel" role="dialog" aria-modal="false" aria-labelledby="vtt-panel-title" hidden>
+ <div class="panel-head"><h3 id="vtt-panel-title"></h3><button id="vtt-close" class="close" aria-label="关闭">×</button></div>
+ <div id="vtt-find-view" hidden>
+  <label class="field" for="vtt-find-query">关键词<input id="vtt-find-query" type="search" maxlength="150" placeholder="名称、别名或记住的片段" autocomplete="off"></label>
+  <div class="find-fields">
+   <label class="field">类别<select id="vtt-find-category"></select></label>
+   <label class="field">感受<select id="vtt-find-status"></select></label>
+   <label class="field">关联地点<select id="vtt-find-place"><option value="">全部地点</option></select></label>
+  </div>
+  <div class="find-heading"><p id="vtt-find-summary" class="meta" aria-live="polite"></p><button id="vtt-find-clear" type="button" class="action" hidden>清除筛选</button></div>
+  <ol id="vtt-find-results" class="find-results" aria-label="画布检索结果"></ol>
+ </div>
+ <div id="vtt-detail-view" hidden><p id="vtt-meta" class="meta"></p><p id="vtt-cue" class="cue"></p><div id="vtt-cover-meta" class="cover-meta" hidden><span id="vtt-cover-state" role="status"></span><a id="vtt-cover-source" target="_blank" rel="noopener noreferrer" hidden></a><button id="vtt-cover-retry" class="action" hidden>重试配图</button></div><label class="field">接触与感受<select id="vtt-status"></select></label><details id="vtt-connections" hidden><summary id="vtt-connection-count">关联连线</summary><div id="vtt-relation" class="connection-list"></div></details><details id="vtt-memory"><summary>片段与来源</summary><div id="vtt-sources" class="sources"></div><label class="field">记住的片段<textarea id="vtt-note" rows="2" maxlength="280" placeholder="人物、台词、一个场景…"></textarea></label></details><div class="actions"><button id="vtt-associate" class="action main">展开联想</button><button id="vtt-link-from" class="action">连接到…</button><button id="vtt-focus" class="action">移到中心</button><button id="vtt-remove" class="action danger">删除节点</button></div></div>
+ <div id="vtt-link-view" hidden><p class="meta">手动关联</p><div class="link-pair"><strong id="vtt-link-from-name"></strong><span id="vtt-link-arrow" aria-hidden="true">→</span><strong id="vtt-link-to-name"></strong></div><button id="vtt-link-swap" class="action link-swap" aria-label="交换关联方向">⇄ 交换方向</button><label class="field">关系<select id="vtt-link-type"></select></label><p id="vtt-link-preview" class="link-preview"></p><label class="field">补一句关联（可选）<textarea id="vtt-link-note" rows="2" maxlength="160" placeholder="世界观、叙事方式，或者一个具体意象…"></textarea></label><p id="vtt-link-error" class="link-error" role="status" hidden></p><div class="actions"><button id="vtt-link-confirm" class="action main">确认连线</button><button id="vtt-link-delete" class="action danger" hidden>移除连线</button></div></div>
+ <div id="vtt-edge-view" hidden><div class="link-pair"><strong id="vtt-edge-from-name"></strong><span id="vtt-edge-arrow" aria-hidden="true"></span><strong id="vtt-edge-to-name"></strong></div><p id="vtt-edge-description" class="link-preview"></p><div class="actions"><button id="vtt-edge-delete" class="action danger">移除连线</button></div></div>
+ <div id="vtt-add-view" hidden><label class="field">名称或关键词<div class="lookup-input"><input id="vtt-add-title" type="text" maxlength="200" autocomplete="off" placeholder="作品、地点，或记得的一个片段"><button id="vtt-add-confirm" class="action main">搜索</button></div></label><div id="vtt-lookup-categories" class="lookup-categories" aria-label="搜索范围"></div><div id="vtt-wearlog-actions" class="wearlog-actions" hidden><button id="vtt-wearlog-open" class="action">从 Wearlog 选</button><input id="vtt-wearlog-filter" type="search" aria-label="筛选 Wearlog 单品" placeholder="筛名称、品牌或品类" hidden><span>也可粘贴 Wearlog 分享链接</span></div><p id="vtt-lookup-count" class="meta" hidden></p><div id="vtt-lookup-grid" class="candidate-grid"></div><p id="vtt-lookup-empty" class="cue" hidden>试试另一个名字，或者补充人物、场景等线索。</p><div class="candidate-footer"><div id="vtt-lookup-pages" class="candidate-pages" hidden><button id="vtt-lookup-prev" class="action" aria-label="上一页搜索结果">←</button><span id="vtt-lookup-page-label"></span><button id="vtt-lookup-next" class="action" aria-label="下一页搜索结果">→</button></div><div class="search-actions"><button id="vtt-lookup-cancel" class="action" hidden>停止</button><button id="vtt-lookup-more" class="action main" hidden>再找 5 个</button></div></div><p id="vtt-lookup-state" class="search-state" role="status" aria-live="polite"></p></div>
+ <div id="vtt-batch-view" hidden>
+  <div class="batch-toolbar"><label>专题 <select id="vtt-batch-select"></select></label><button id="vtt-batch-review" class="action" aria-pressed="false">查看略过</button></div>
+  <p id="vtt-batch-count" class="meta" aria-live="polite"></p>
+  <div id="vtt-batch-grid" class="candidate-grid"></div>
+  <div class="candidate-footer"><div class="candidate-pages"><button id="vtt-batch-prev" class="action" aria-label="上一页">←</button><span id="vtt-batch-page"></span><button id="vtt-batch-next" class="action" aria-label="下一页">→</button></div></div>
+ </div>
+ <div id="vtt-candidates-view" hidden>
+  <div class="candidate-heading"><span class="candidate-scope">相近作品 · 创作来路</span><span id="vtt-candidate-count" class="meta"></span></div>
+  <div id="vtt-candidate-grid" class="candidate-grid"></div>
+  <p id="vtt-candidate-empty" class="cue" hidden>从这个作品出发，找几个风格与思想相近的作品。</p>
+  <div class="candidate-footer"><div class="candidate-pages"><button id="vtt-page-prev" class="action" aria-label="上一页">←</button><span id="vtt-page-label"></span><button id="vtt-page-next" class="action" aria-label="下一页">→</button></div><div class="search-actions"><button id="vtt-search-cancel" class="action" hidden>停止</button><button id="vtt-search" class="action main">再联想 5 个</button></div></div>
+  <p id="vtt-search-state" class="search-state" role="status" aria-live="polite"></p>
+ </div>
+ <div id="vtt-report-view" hidden><p id="vtt-report-summary" class="cue"></p><div class="actions"><a class="action main" href="/report">打开品味报告</a></div></div>
+</section></main></div><script src="canvas.js"></script></body></html>

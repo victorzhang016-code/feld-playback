@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "initialFocus": "disco",
+  "canvas": {
+    "ids": [
+      "disco"
+    ],
+    "focusId": "disco"
+  },
+  "nodes": [
+    {
+      "id": "disco",
+      "title": "极乐迪斯科",
+      "kind": "work",
+      "medium": "游戏",
+      "status": "influenced",
+      "image": "/assets/demo/game.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "fularji",
+      "title": "富拉尔基",
+      "kind": "place",
+      "medium": "地点",
+      "status": "influenced",
+      "image": "/assets/demo/map.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "factory",
+      "title": "钢的琴",
+      "kind": "work",
+      "medium": "电影",
+      "status": "influenced",
+      "image": "/assets/demo/film.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "park",
+      "title": "大运河杭钢公园",
+      "kind": "place",
+      "medium": "地点",
+      "status": "influenced",
+      "image": "/assets/demo/map.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "hangzhou",
+      "title": "杭州",
+      "kind": "place",
+      "medium": "地点",
+      "status": "influenced",
+      "image": "/assets/demo/map.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "waterfront",
+      "title": "西九龙海滨公园",
+      "kind": "place",
+      "medium": "地点",
+      "status": "influenced",
+      "image": "/assets/feld-west-kowloon.jpg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "hongkong",
+      "title": "香港",
+      "kind": "place",
+      "medium": "地点",
+      "status": "influenced",
+      "image": "/assets/feld-hong-kong-night.jpg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "composer",
+      "title": "梅林茂",
+      "kind": "work",
+      "medium": "音乐",
+      "status": "influenced",
+      "image": "/assets/demo/music.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "japan",
+      "title": "日本",
+      "kind": "place",
+      "medium": "地点",
+      "status": "influenced",
+      "image": "/assets/demo/map.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "kyoto",
+      "title": "京都",
+      "kind": "place",
+      "medium": "地点",
+      "status": "influenced",
+      "image": "/assets/demo/map.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "mplus",
+      "title": "M+ 博物馆",
+      "kind": "place",
+      "medium": "地点",
+      "status": "liked",
+      "image": "/assets/demo/map.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "mood",
+      "title": "花样年华",
+      "kind": "work",
+      "medium": "电影",
+      "status": "influenced",
+      "image": "/assets/demo/film.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "sea",
+      "title": "Sea Power",
+      "kind": "work",
+      "medium": "音乐",
+      "status": "influenced",
+      "image": "/assets/demo/music.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "phasmid",
+      "title": "伊苏林迪竹节虫",
+      "kind": "element",
+      "medium": "作品元素",
+      "status": "influenced",
+      "image": "/assets/demo/element.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "cities",
+      "title": "看不见的城市",
+      "kind": "work",
+      "medium": "文学",
+      "status": "influenced",
+      "image": "/assets/demo/book.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "dream",
+      "title": "红楼梦",
+      "kind": "work",
+      "medium": "文学",
+      "status": "liked",
+      "image": "/assets/demo/book.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "snow",
+      "title": "雪国",
+      "kind": "work",
+      "medium": "文学",
+      "status": "influenced",
+      "image": "/assets/demo/book.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "odyssey",
+      "title": "奥德赛",
+      "kind": "work",
+      "medium": "文学",
+      "status": "uncertain",
+      "image": "/assets/demo/book.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "baron",
+      "title": "树上的男爵",
+      "kind": "work",
+      "medium": "文学",
+      "status": "liked",
+      "image": "/assets/demo/book.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "texts",
+      "title": "论语",
+      "kind": "work",
+      "medium": "文学",
+      "status": "liked",
+      "image": "/assets/demo/book.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "eva",
+      "title": "EVA",
+      "kind": "work",
+      "medium": "动漫",
+      "status": "influenced",
+      "image": "/assets/demo/animation.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "pond",
+      "title": "千与千寻",
+      "kind": "work",
+      "medium": "动漫",
+      "status": "influenced",
+      "image": "/assets/demo/animation.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "tatami",
+      "title": "四叠半神话大系",
+      "kind": "work",
+      "medium": "动漫",
+      "status": "liked",
+      "image": "/assets/demo/animation.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "cowboy",
+      "title": "星际牛仔",
+      "kind": "work",
+      "medium": "动漫",
+      "status": "interested",
+      "image": "/assets/demo/animation.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "outer",
+      "title": "星际拓荒",
+      "kind": "work",
+      "medium": "游戏",
+      "status": "influenced",
+      "image": "/assets/demo/game.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "babel",
+      "title": "巴别塔圣歌",
+      "kind": "work",
+      "medium": "游戏",
+      "status": "liked",
+      "image": "/assets/demo/game.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "goro",
+      "title": "Gorogoa",
+      "kind": "work",
+      "medium": "游戏",
+      "status": "interested",
+      "image": "/assets/demo/game.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    },
+    {
+      "id": "church",
+      "title": "光之教堂",
+      "kind": "place",
+      "medium": "地点",
+      "status": "influenced",
+      "image": "/assets/demo/map.svg",
+      "imageRole": "演示图像",
+      "origin": "演示样例"
+    }
+  ],
+  "edges": [
+    {
+      "id": "example-1",
+      "to": "factory",
+      "type": "place_context",
+      "relation": "东北工业城市与工厂生活",
+      "from": "fularji"
+    },
+    {
+      "id": "example-2",
+      "to": "park",
+      "type": "association",
+      "relation": "工业遗存与城市生活",
+      "from": "factory"
+    },
+    {
+      "id": "example-3",
+      "to": "hangzhou",
+      "type": "place_context",
+      "relation": "杭州的工业遗存公园",
+      "from": "park"
+    },
+    {
+      "id": "example-4",
+      "to": "waterfront",
+      "type": "association",
+      "relation": "比较两地的城市公共空间",
+      "from": "hangzhou"
+    },
+    {
+      "id": "example-5",
+      "to": "hongkong",
+      "type": "place_context",
+      "relation": "西九龙文化区的海滨空间",
+      "from": "waterfront"
+    },
+    {
+      "id": "example-6",
+      "to": "composer",
+      "type": "place_context",
+      "relation": "关联香港电影配乐",
+      "from": "hongkong"
+    },
+    {
+      "id": "example-7",
+      "to": "japan",
+      "type": "place_context",
+      "relation": "日本作曲家",
+      "from": "composer"
+    },
+    {
+      "id": "example-8",
+      "to": "mood",
+      "type": "soundtrack",
+      "relation": "电影配乐",
+      "from": "composer"
+    },
+    {
+      "id": "example-9",
+      "to": "mplus",
+      "type": "place_context",
+      "relation": "同在西九龙文化区",
+      "from": "waterfront"
+    },
+    {
+      "id": "example-10",
+      "to": "kyoto",
+      "type": "place_context",
+      "relation": "日本的城市",
+      "from": "japan"
+    },
+    {
+      "id": "example-11",
+      "to": "sea",
+      "type": "soundtrack",
+      "relation": "游戏原声",
+      "from": "disco"
+    },
+    {
+      "id": "example-12",
+      "to": "disco",
+      "type": "component",
+      "relation": "游戏中的角色",
+      "from": "phasmid"
+    },
+    {
+      "id": "example-13",
+      "to": "baron",
+      "type": "same_creator",
+      "relation": "伊塔洛·卡尔维诺",
+      "from": "cities"
+    },
+    {
+      "id": "example-14",
+      "to": "kyoto",
+      "type": "place_context",
+      "relation": "作品背景关联京都",
+      "from": "tatami"
+    },
+    {
+      "id": "example-15",
+      "to": "japan",
+      "type": "place_context",
+      "relation": "日本文学",
+      "from": "snow"
+    },
+    {
+      "id": "example-16",
+      "to": "fularji",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "disco"
+    },
+    {
+      "id": "example-17",
+      "to": "cities",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "disco"
+    },
+    {
+      "id": "example-18",
+      "to": "outer",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "disco"
+    },
+    {
+      "id": "example-19",
+      "to": "eva",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "disco"
+    },
+    {
+      "id": "example-20",
+      "to": "babel",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "disco"
+    },
+    {
+      "id": "example-21",
+      "to": "odyssey",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "cities"
+    },
+    {
+      "id": "example-22",
+      "to": "goro",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "cities"
+    },
+    {
+      "id": "example-23",
+      "to": "hangzhou",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "dream"
+    },
+    {
+      "id": "example-24",
+      "to": "texts",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "dream"
+    },
+    {
+      "id": "example-25",
+      "to": "japan",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "eva"
+    },
+    {
+      "id": "example-26",
+      "to": "japan",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "pond"
+    },
+    {
+      "id": "example-27",
+      "to": "eva",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "cowboy"
+    },
+    {
+      "id": "example-28",
+      "to": "goro",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "outer"
+    },
+    {
+      "id": "example-29",
+      "to": "babel",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "baron"
+    },
+    {
+      "id": "example-30",
+      "to": "dream",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "factory"
+    },
+    {
+      "id": "example-31",
+      "to": "mood",
+      "type": "association",
+      "relation": "主题相近",
+      "from": "waterfront"
+    }
+  ],
+  "candidateBatches": []
+}

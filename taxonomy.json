@@ -1,0 +1,12 @@
+[
+  ["game", "游戏", "--cyan", "游戏|遊戲|\\b(?:video )?games?\\b"],
+  ["anime", "动漫", "--anime", "动漫|動漫|动画|動畫|アニメ|\\b(?:anime|animation|animated)\\b"],
+  ["film", "电影", "--film", "电影|電影|映画|影片|\\b(?:films?|movies?)\\b"],
+  ["television", "电视剧", "--tv", "电视剧|電視劇|电视连续剧|電視連續劇|连续剧|影集|网剧|網劇|特摄剧|特攝劇|\\b(?:television|TV series|TV drama)\\b"],
+  ["stage", "舞台戏剧", "--stage", "舞台|话剧|話劇|戏剧|戲劇|歌剧|歌劇|音乐剧|音樂劇|音樂劇場|戏曲|戲曲|芭蕾|剧场演出|劇場演出|\\b(?:stage|theatre|theater|opera|ballet|musical|play)\\b"],
+  ["music", "音乐", "--violet", "音乐|音樂|原声|原聲|原曲|配乐|配樂|歌曲|单曲|單曲|专辑|專輯|乐队|樂隊|\\b(?:music|album|song|soundtrack|original score|band)\\b"],
+  ["painting", "绘画", "--red", "绘画|繪畫|油画|油畫|水彩|水墨|国画|國畫|壁画|壁畫|插画|插畫|画作|畫作|画家|畫家|版画|版畫|\\b(?:paintings?|painters?|illustrations?|illustrators?|murals?|watercolou?rs?)\\b"],
+  ["text", "文字", "--yellow", "漫画|漫畫|剧本|劇本|\\b(?:comics?|manga|screenplay|script)\\b"],
+  ["clothing", "服装", "--clothing", "服装|服裝|衣物|穿搭|时装|時裝|衣饰|衣飾|外套|上装|上裝|下装|下裝|配饰|配飾|鞋履|\\b(?:fashion|clothing|garments?|apparel|outfits?|footwear)\\b"],
+  ["place", "地点", "--green", "地点|地點"]
+]
